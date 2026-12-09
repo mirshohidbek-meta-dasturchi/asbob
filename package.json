@@ -1,0 +1,13 @@
+{
+  "name": "ustamarket",
+  "version": "1.0.0",
+  "description": "UstaMarket — asbob-uskunalar internet do‘koni (Vanilla JS + Vercel Serverless + Telegram)",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "sync-catalog": "node scripts/sync-catalog.js",
+    "test": "node scripts/test-api.js",
+    "dev": "npx vercel dev"
+  }
+}

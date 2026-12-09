@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UstaMarket — Har qanday ish uchun ishonchli asboblar!</title>
+  <meta name="description" content="UstaMarket — sifatli, zamonaviy va ishonchli asbob-uskunalar internet do‘koni.">
+  <meta name="theme-color" content="#0b0b0c">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <script>
+    /* Sahifa yuklanishidan oldin tanlangan rejimni qo‘llash (miltillashning oldini oladi) */
+    try { var t = localStorage.getItem('um_theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div class="bg-layer" aria-hidden="true"></div>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo" aria-label="UstaMarket">
+        <img src="assets/icons/logo.svg" alt="" width="40" height="40">
+        <span class="logo-text">Usta<b>Market</b></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Asosiy menyu">
+        <a href="#home" data-i18n="nav.home">Bosh sahifa</a>
+        <a href="#products" data-i18n="nav.products">Mahsulotlar</a>
+        <a href="#categories" data-i18n="nav.categories">Kategoriyalar</a>
+        <a href="#about" data-i18n="nav.about">Biz haqimizda</a>
+        <a href="#contact" data-i18n="nav.contact">Aloqa</a>
+        <a href="#" class="mobile-only" data-action="register" data-i18n="nav.register">Ro‘yxatdan o‘tish</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="searchToggle" type="button" data-i18n-aria="nav.search" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        </button>
+
+        <div class="lang" id="lang">
+          <button class="icon-btn lang-btn" id="langBtn" type="button" data-i18n-aria="nav.lang" aria-haspopup="listbox" aria-expanded="false">
+            <span id="langFlag">🇺🇿</span><span class="lang-code" id="langCode">UZ</span>
+          </button>
+          <ul class="lang-menu" id="langMenu" role="listbox" hidden>
+            <li><button type="button" role="option" data-lang="uz">🇺🇿 O‘zbek</button></li>
+            <li><button type="button" role="option" data-lang="ru">🇷🇺 Русский</button></li>
+            <li><button type="button" role="option" data-lang="en">🇬🇧 English</button></li>
+          </ul>
+        </div>
+
+        <button class="icon-btn" id="themeBtn" type="button" data-i18n-aria="nav.theme">
+          <svg class="i-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+
+        <button class="icon-btn cart-btn" id="cartBtn" type="button" data-i18n-aria="nav.cart">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1.4"/><circle cx="19" cy="21" r="1.4"/><path d="M2 3h3l2.7 12.4a2 2 0 002 1.6h8.6a2 2 0 002-1.5L22 7H6"/></svg>
+          <span class="badge" id="cartCount">0</span>
+        </button>
+
+        <button class="btn btn-primary btn-sm reg-btn" id="regBtn" type="button" data-i18n="nav.register">Ro‘yxatdan o‘tish</button>
+
+        <button class="icon-btn burger" id="burger" type="button" data-i18n-aria="nav.menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="search-panel" id="searchPanel" hidden>
+      <div class="container">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          <input type="search" id="navSearch" data-i18n-placeholder="search.placeholder" placeholder="Mahsulot qidirish..." autocomplete="off">
+          <button class="icon-btn" id="searchClose" type="button" data-i18n-aria="search.close">✕</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="chip" data-i18n="hero.badge">Professional asbob-uskunalar do‘koni</span>
+          <h1 data-i18n="hero.title">Har qanday ish uchun ishonchli asboblar!</h1>
+          <p class="lead" data-i18n="hero.text">UstaMarket — sifatli, zamonaviy va ishonchli asbob-uskunalar bir joyda.</p>
+          <div class="hero-cta">
+            <a href="#popular" class="btn btn-primary btn-lg" data-i18n="hero.cta1">Xarid qilish</a>
+            <a href="#products" class="btn btn-ghost btn-lg" data-i18n="hero.cta2">Mahsulotlarni ko‘rish</a>
+          </div>
+          <ul class="hero-stats">
+            <li><b id="statProducts">70</b><span data-i18n="hero.s1">ta mahsulot</span></li>
+            <li><b id="statCats">11</b><span data-i18n="hero.s2">ta kategoriya</span></li>
+            <li><b>3</b><span data-i18n="hero.s3">ta til</span></li>
+          </ul>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hv-glow"></div>
+          <div class="hv-card hv-main"><img src="assets/images/casedsets-01.jpg" alt="" data-fb></div>
+          <div class="hv-card hv-a"><img src="assets/images/grinders-02.jpg" alt="" data-fb></div>
+          <div class="hv-card hv-b"><img src="assets/images/wrenchsets-08.jpg" alt="" data-fb></div>
+          <div class="hv-card hv-c"><img src="assets/images/hammers-06.jpg" alt="" data-fb></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- POPULAR -->
+    <section class="section" id="popular">
+      <div class="container">
+        <div class="section-head"><h2 data-i18n="popular.title">Mashhur mahsulotlar</h2><p data-i18n="popular.sub"></p></div>
+        <div class="grid" id="popularGrid"></div>
+      </div>
+    </section>
+
+    <!-- NEW -->
+    <section class="section alt" id="new">
+      <div class="container">
+        <div class="section-head"><h2 data-i18n="new.title">Yangi mahsulotlar</h2><p data-i18n="new.sub"></p></div>
+        <div class="grid" id="newGrid"></div>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-head"><h2 data-i18n="cats.title">Kategoriyalar</h2><p data-i18n="cats.sub"></p></div>
+        <div class="cat-grid" id="catGrid"></div>
+      </div>
+    </section>
+
+    <!-- CATALOG -->
+    <section class="section alt" id="products">
+      <div class="container">
+        <div class="section-head"><h2 data-i18n="catalog.title">Barcha mahsulotlar</h2><p data-i18n="catalog.sub"></p></div>
+        <div class="toolbar">
+          <label class="field search-field">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+            <input type="search" id="catSearch" data-i18n-placeholder="catalog.search" autocomplete="off">
+          </label>
+          <select id="catFilter" class="field" aria-label="Kategoriya"></select>
+          <select id="sortSelect" class="field" aria-label="Saralash">
+            <option value="default" data-i18n="sort.default"></option>
+            <option value="asc" data-i18n="sort.asc"></option>
+            <option value="desc" data-i18n="sort.desc"></option>
+            <option value="new" data-i18n="sort.new"></option>
+            <option value="fav" data-i18n="sort.fav"></option>
+          </select>
+        </div>
+        <p class="result-count" id="resultCount" aria-live="polite"></p>
+        <div class="grid" id="productGrid"></div>
+        <div class="empty" id="emptyState" hidden>
+          <div class="empty-ico">🔍</div>
+          <p id="emptyText"></p>
+          <button class="btn btn-ghost" id="resetFilters" type="button" data-i18n="catalog.reset"></button>
+        </div>
+        <div class="center"><button class="btn btn-ghost btn-lg" id="moreBtn" type="button" data-i18n="catalog.more" hidden></button></div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div>
+          <h2 data-i18n="about.title">Biz haqimizda</h2>
+          <p class="lead" data-i18n="about.t1"></p>
+          <p class="muted" data-i18n="about.t2"></p>
+        </div>
+        <div class="about-visual" aria-hidden="true">
+          <img src="assets/images/axes-03.jpg" alt="" data-fb><img src="assets/images/petrol-01.jpg" alt="" data-fb><img src="assets/images/mastersets-01.jpg" alt="" data-fb><img src="assets/images/handsaws-03.jpg" alt="" data-fb>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY -->
+    <section class="section alt" id="why">
+      <div class="container">
+        <div class="section-head"><h2 data-i18n="why.title">Nima uchun UstaMarket?</h2></div>
+        <div class="why-grid">
+          <article class="why-card"><div class="why-ico">🧰</div><h3 data-i18n="why.1t"></h3><p data-i18n="why.1d"></p></article>
+          <article class="why-card"><div class="why-ico">🛒</div><h3 data-i18n="why.2t"></h3><p data-i18n="why.2d"></p></article>
+          <article class="why-card"><div class="why-ico">✈️</div><h3 data-i18n="why.3t"></h3><p data-i18n="why.3d"></p></article>
+          <article class="why-card"><div class="why-ico">🌐</div><h3 data-i18n="why.4t"></h3><p data-i18n="why.4d"></p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-head"><h2 data-i18n="rev.title">Mijozlar fikrlari</h2><p data-i18n="rev.note"></p></div>
+        <div class="rev-grid">
+          <figure class="rev-card"><div class="stars" aria-hidden="true">★★★★★</div><blockquote data-i18n="rev.1"></blockquote><figcaption data-i18n="rev.1n"></figcaption></figure>
+          <figure class="rev-card"><div class="stars" aria-hidden="true">★★★★★</div><blockquote data-i18n="rev.2"></blockquote><figcaption data-i18n="rev.2n"></figcaption></figure>
+          <figure class="rev-card"><div class="stars" aria-hidden="true">★★★★★</div><blockquote data-i18n="rev.3"></blockquote><figcaption data-i18n="rev.3n"></figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section alt" id="contact">
+      <div class="container">
+        <div class="section-head"><h2 data-i18n="contact.title">Aloqa</h2><p data-i18n="contact.sub"></p></div>
+        <div class="contact-grid">
+          <div class="contact-card"><div class="why-ico">📞</div><h3 data-i18n="contact.phone"></h3><p class="c-phone"></p><a class="btn btn-primary btn-sm c-call" href="#" data-i18n="contact.call"></a></div>
+          <div class="contact-card"><div class="why-ico">✈️</div><h3 data-i18n="contact.telegram"></h3><p class="c-tg"></p><a class="btn btn-primary btn-sm c-tglink" href="#" target="_blank" rel="noopener" data-i18n="contact.write"></a></div>
+          <div class="contact-card"><div class="why-ico">📍</div><h3 data-i18n="contact.address"></h3><p data-i18n="contact.addrval"></p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="logo"><img src="assets/icons/logo.svg" alt="" width="40" height="40"><span class="logo-text">Usta<b>Market</b></span></a>
+        <p class="muted" data-i18n="footer.desc"></p>
+      </div>
+      <div>
+        <h4 data-i18n="footer.links"></h4>
+        <ul class="flinks">
+          <li><a href="#home" data-i18n="nav.home"></a></li><li><a href="#products" data-i18n="nav.products"></a></li><li><a href="#categories" data-i18n="nav.categories"></a></li><li><a href="#about" data-i18n="nav.about"></a></li><li><a href="#contact" data-i18n="nav.contact"></a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer.contact"></h4>
+        <ul class="flinks">
+          <li>📞 <a class="c-call-text" href="#"></a></li>
+          <li>✈️ <a class="c-tglink-text" href="#" target="_blank" rel="noopener"></a></li>
+          <li>📍 <span data-i18n="contact.addrval"></span></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer.social"></h4>
+        <div class="socials">
+          <a class="social c-tglink" href="#" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M22 3L2 11l6.500 2.500L10.500 20l3.200-4.200L18.500 19z"/><path d="M8.500 13.500L22 3"/></svg></a>
+          <a class="social c-ig" href="#" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a class="social c-fb" href="#" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year">2026</span> UstaMarket. <span data-i18n="footer.rights"></span></span></div>
+  </footer>
+
+  <!-- CART DRAWER -->
+  <div class="overlay" id="cartOverlay" hidden></div>
+  <aside class="drawer" id="cartDrawer" aria-labelledby="cartTitle" aria-hidden="true">
+    <div class="drawer-head">
+      <h3 id="cartTitle" data-i18n="cart.title">Savatcha</h3>
+      <button class="icon-btn" id="cartClose" type="button" data-i18n-aria="p.close">✕</button>
+    </div>
+    <div class="drawer-body" id="cartBody"></div>
+    <div class="drawer-foot" id="cartFoot">
+      <div class="total-row"><span data-i18n="cart.total">Umumiy narx</span><b id="cartTotal">0</b></div>
+      <button class="btn btn-primary btn-block btn-lg" id="checkoutBtn" type="button" data-i18n="cart.checkout">Buyurtma berish</button>
+      <button class="link-btn" id="clearCart" type="button" data-i18n="cart.clear">Savatchani tozalash</button>
+    </div>
+  </aside>
+
+  <!-- PRODUCT MODAL -->
+  <div class="modal" id="productModal" hidden role="dialog" aria-modal="true" aria-labelledby="pmTitle">
+    <div class="modal-box wide">
+      <button class="icon-btn modal-x" type="button" data-close data-i18n-aria="p.close">✕</button>
+      <div class="pm" id="pmBody"></div>
+    </div>
+  </div>
+
+  <!-- CHECKOUT MODAL -->
+  <div class="modal" id="checkoutModal" hidden role="dialog" aria-modal="true" aria-labelledby="coTitle">
+    <div class="modal-box">
+      <button class="icon-btn modal-x" type="button" data-close data-i18n-aria="p.close">✕</button>
+      <h3 id="coTitle" data-i18n="co.title">Buyurtma berish</h3>
+      <form id="checkoutForm" novalidate>
+        <label class="flabel"><span data-i18n="co.name"></span>
+          <input class="input" name="name" type="text" autocomplete="name" maxlength="80" data-i18n-placeholder="co.ph.name"></label>
+        <label class="flabel"><span data-i18n="co.phone"></span>
+          <input class="input" name="phone" type="tel" autocomplete="tel" maxlength="25" inputmode="tel" data-i18n-placeholder="co.ph.phone"></label>
+        <label class="flabel"><span data-i18n="co.address"></span>
+          <input class="input" name="address" type="text" autocomplete="street-address" maxlength="300" data-i18n-placeholder="co.ph.address"></label>
+        <label class="flabel"><span><span data-i18n="co.comment"></span> <em class="opt">(<span data-i18n="co.optional"></span>)</em></span>
+          <textarea class="input" name="comment" rows="2" maxlength="500" data-i18n-placeholder="co.ph.comment"></textarea></label>
+        <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="co-items"><h4 data-i18n="co.items"></h4><ul id="coItems"></ul>
+          <div class="total-row"><span data-i18n="cart.total"></span><b id="coTotal"></b></div></div>
+        <p class="form-error" id="coError" role="alert" hidden></p>
+        <button class="btn btn-primary btn-block btn-lg" id="coSubmit" type="submit" data-i18n="co.submit"></button>
+      </form>
+    </div>
+  </div>
+
+  <!-- SUCCESS MODAL -->
+  <div class="modal" id="successModal" hidden role="dialog" aria-modal="true" aria-labelledby="okTitle">
+    <div class="modal-box success">
+      <div class="ok-ring"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></div>
+      <h3 id="okTitle" data-i18n="ok.title"></h3>
+      <p class="muted" data-i18n="ok.text"></p>
+      <p class="ok-id"><span data-i18n="ok.id"></span>: <b id="okId"></b></p>
+      <button class="btn btn-primary btn-block" type="button" data-close data-i18n="ok.close"></button>
+    </div>
+  </div>
+
+  <!-- REGISTER MODAL -->
+  <div class="modal" id="regModal" hidden role="dialog" aria-modal="true" aria-labelledby="regTitle">
+    <div class="modal-box">
+      <button class="icon-btn modal-x" type="button" data-close data-i18n-aria="p.close">✕</button>
+      <h3 id="regTitle" data-i18n="reg.title">Ro‘yxatdan o‘tish</h3>
+      <p class="notice" data-i18n="reg.demo"></p>
+      <form id="regForm" novalidate>
+        <label class="flabel"><span data-i18n="reg.name"></span><input class="input" name="name" type="text" autocomplete="name" maxlength="60"></label>
+        <label class="flabel"><span data-i18n="reg.contact"></span><input class="input" name="contact" type="text" autocomplete="username" maxlength="80"></label>
+        <label class="flabel"><span data-i18n="reg.pass"></span><input class="input" name="pass" type="password" autocomplete="new-password" maxlength="64"></label>
+        <label class="flabel"><span data-i18n="reg.pass2"></span><input class="input" name="pass2" type="password" autocomplete="new-password" maxlength="64"></label>
+        <p class="form-error" id="regError" role="alert" hidden></p>
+        <button class="btn btn-primary btn-block btn-lg" type="submit" data-i18n="reg.submit"></button>
+      </form>
+    </div>
+  </div>
+
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/language.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/telegram.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

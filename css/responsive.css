@@ -1,0 +1,61 @@
+/* UstaMarket — moslashuvchan dizayn (kompyuter, noutbuk, planshet, telefon) */
+@media (max-width: 1100px) {
+  .nav-links a { padding: 8px 9px; font-size: .9rem; }
+  .reg-btn { padding: 8px 10px; font-size: .82rem; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 960px) {
+  .burger { display: inline-flex; }
+  .nav-links { position: fixed; left: 0; right: 0; top: 72px; flex-direction: column; margin: 0; padding: 12px 20px 20px; gap: 2px; background: var(--surface); border-bottom: 1px solid var(--border); box-shadow: var(--shadow); transform: translateY(-12px); opacity: 0; visibility: hidden; transition: all .25s var(--ease); max-height: calc(100dvh - 72px); overflow-y: auto; }
+  .nav-links.open { transform: none; opacity: 1; visibility: visible; }
+  .nav-links a { padding: 14px 12px; font-size: 1.05rem; }
+  .hero-grid, .about-grid { grid-template-columns: 1fr; }
+  .hero { padding-top: 36px; }
+  .hero-visual { max-width: 420px; order: -1; }
+  .toolbar { grid-template-columns: 1fr 1fr; }
+  .search-field { grid-column: 1 / -1; }
+  .pm { grid-template-columns: 1fr; gap: 18px; }
+  .pm-img { max-width: 360px; margin-inline: auto; width: 100%; }
+}
+@media (max-width: 640px) {
+  .container { width: calc(100% - 28px); }
+  .nav-inner { gap: 8px; height: 64px; }
+  .nav-links { top: 64px; max-height: calc(100dvh - 64px); }
+  .logo-text { font-size: 1.05rem; }
+  .logo img { width: 34px; height: 34px; }
+  .nav-actions { gap: 6px; }
+  .reg-btn { display: none; }
+  .mobile-only { display: block; color: var(--accent) !important; font-weight: 800 !important; }
+  .icon-btn { min-width: 40px; height: 40px; }
+  .lang-code { display: none; }
+  .section { padding: 52px 0; }
+  .hero h1 { font-size: 2.1rem; }
+  .hero-cta .btn { flex: 1 1 100%; }
+  .hero-stats { gap: 22px; }
+  .grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .card-body { padding: 12px; }
+  .card-title { font-size: .92rem; }
+  .card-desc { font-size: .8rem; min-height: 0; -webkit-line-clamp: 2; }
+  .price-row { flex-direction: column; align-items: flex-start; gap: 0; }
+  .code { white-space: nowrap; }
+  .price { font-size: 1.02rem; }
+  .card-actions { grid-template-columns: 1fr; }
+  .qty { justify-content: space-between; }
+  .qty button { flex: 0 0 44px; height: 42px; }
+  .add-btn { padding: 11px 8px; font-size: .85rem; min-height: 44px; }
+  .detail-btn { padding: 8px; }
+  .cat-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .toolbar { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; gap: 24px; }
+  .modal { padding: 0; align-items: end; }
+  .modal-box { border-radius: 22px 22px 0 0; max-height: 94dvh; width: 100%; padding: 22px 18px 26px; }
+  .modal-box.wide { padding: 18px; }
+  .pm-actions .btn { min-width: 100%; }
+  .about-visual img:nth-child(even) { transform: none; }
+}
+@media (max-width: 360px) {
+  .grid { grid-template-columns: 1fr; }
+}
+@media (hover: none) {
+  .card:hover, .cat-card:hover, .why-card:hover { transform: none; }
+}

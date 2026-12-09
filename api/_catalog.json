@@ -1,0 +1,422 @@
+{
+ "1": {
+  "code": "UM-HM-001",
+  "price": 45000,
+  "name": "Mini tirnoqchi bolg‘a 8 oz",
+  "stock": "in"
+ },
+ "2": {
+  "code": "UM-HM-002",
+  "price": 65000,
+  "name": "Slesar bolg‘asi, fiberglass dasta",
+  "stock": "in"
+ },
+ "3": {
+  "code": "UM-HM-003",
+  "price": 72000,
+  "name": "Tirnoqchi bolg‘a, qizil dasta",
+  "stock": "in"
+ },
+ "4": {
+  "code": "UM-HM-004",
+  "price": 98000,
+  "name": "Tirnoqchi bolg‘a, uzun dasta",
+  "stock": "in"
+ },
+ "5": {
+  "code": "UM-HM-005",
+  "price": 55000,
+  "name": "Tirnoqchi bolg‘a, yengil model",
+  "stock": "low"
+ },
+ "6": {
+  "code": "UM-HM-006",
+  "price": 135000,
+  "name": "Yaxlit po‘lat tirnoqchi bolg‘a",
+  "stock": "in"
+ },
+ "7": {
+  "code": "UM-HM-007",
+  "price": 85000,
+  "name": "Qurilish bolg‘asi, apelsin dasta",
+  "stock": "in"
+ },
+ "8": {
+  "code": "UM-HM-008",
+  "price": 78000,
+  "name": "Tirnoqchi bolg‘a, qizil fiberglass",
+  "stock": "in"
+ },
+ "9": {
+  "code": "UM-HM-009",
+  "price": 52000,
+  "name": "Qisqa tirnoqchi bolg‘a",
+  "stock": "in"
+ },
+ "10": {
+  "code": "UM-HM-010",
+  "price": 68000,
+  "name": "Tirnoqchi bolg‘a, klassik shakl",
+  "stock": "in"
+ },
+ "11": {
+  "code": "UM-HM-011",
+  "price": 89000,
+  "name": "Tirnoqchi bolg‘a, firuza dasta",
+  "stock": "in"
+ },
+ "12": {
+  "code": "UM-HM-012",
+  "price": 95000,
+  "name": "Kuvalda, yog‘och dastali",
+  "stock": "in"
+ },
+ "13": {
+  "code": "UM-AX-001",
+  "price": 85000,
+  "name": "Tesha, yog‘och dastali",
+  "stock": "in"
+ },
+ "14": {
+  "code": "UM-AX-002",
+  "price": 92000,
+  "name": "Tesha, och rangli dasta",
+  "stock": "out"
+ },
+ "15": {
+  "code": "UM-AX-003",
+  "price": 118000,
+  "name": "Bolta, yog‘och dastali",
+  "stock": "in"
+ },
+ "16": {
+  "code": "UM-AX-004",
+  "price": 48000,
+  "name": "Qo‘l ketmoni (motiga)",
+  "stock": "in"
+ },
+ "17": {
+  "code": "UM-AX-005",
+  "price": 52000,
+  "name": "Qo‘l ketmoni, ko‘k boshli",
+  "stock": "in"
+ },
+ "18": {
+  "code": "UM-AX-006",
+  "price": 125000,
+  "name": "Kichik bolta, fiberglass dasta",
+  "stock": "in"
+ },
+ "19": {
+  "code": "UM-PS-001",
+  "price": 1450000,
+  "name": "Benzinli arra, qizil",
+  "stock": "in"
+ },
+ "20": {
+  "code": "UM-PS-002",
+  "price": 1350000,
+  "name": "Benzinli arra, sariq",
+  "stock": "in"
+ },
+ "21": {
+  "code": "UM-PS-003",
+  "price": 980000,
+  "name": "Qisqa shinali benzinli arra, qizil",
+  "stock": "in"
+ },
+ "22": {
+  "code": "UM-PS-004",
+  "price": 1650000,
+  "name": "Benzinli arra, yashil-qora",
+  "stock": "in"
+ },
+ "23": {
+  "code": "UM-PS-005",
+  "price": 1550000,
+  "name": "Benzinli arra, to‘q sariq",
+  "stock": "out"
+ },
+ "24": {
+  "code": "UM-PS-006",
+  "price": 890000,
+  "name": "Yengil benzinli arra, qora-qizil",
+  "stock": "in"
+ },
+ "25": {
+  "code": "UM-PS-007",
+  "price": 920000,
+  "name": "Qisqa shinali benzinli arra, sariq-yashil",
+  "stock": "in"
+ },
+ "26": {
+  "code": "UM-ES-001",
+  "price": 780000,
+  "name": "Elektr zanjirli arra, qora-qizil",
+  "stock": "in"
+ },
+ "27": {
+  "code": "UM-ES-002",
+  "price": 720000,
+  "name": "Elektr zanjirli arra, sariq",
+  "stock": "in"
+ },
+ "28": {
+  "code": "UM-ES-003",
+  "price": 690000,
+  "name": "Elektr zanjirli arra, sariq-qora",
+  "stock": "in"
+ },
+ "29": {
+  "code": "UM-ES-004",
+  "price": 640000,
+  "name": "Ixcham elektr zanjirli arra",
+  "stock": "in"
+ },
+ "30": {
+  "code": "UM-ES-005",
+  "price": 760000,
+  "name": "Elektr zanjirli arra, to‘q sariq",
+  "stock": "in"
+ },
+ "31": {
+  "code": "UM-ES-006",
+  "price": 560000,
+  "name": "Akkumulyatorli mini zanjirli arra 24V",
+  "stock": "in"
+ },
+ "32": {
+  "code": "UM-ES-007",
+  "price": 840000,
+  "name": "Elektr zanjirli arra, qora-qizil, uzun shina",
+  "stock": "low"
+ },
+ "33": {
+  "code": "UM-HS-001",
+  "price": 75000,
+  "name": "Bog‘ arrasi, egri tig‘li, sariq tutqich",
+  "stock": "in"
+ },
+ "34": {
+  "code": "UM-HS-002",
+  "price": 68000,
+  "name": "Bog‘ arrasi, egri tig‘li, qizil tutqich",
+  "stock": "in"
+ },
+ "35": {
+  "code": "UM-HS-003",
+  "price": 42000,
+  "name": "Yog‘och arrasi, ko‘k tutqich",
+  "stock": "in"
+ },
+ "36": {
+  "code": "UM-HS-004",
+  "price": 58000,
+  "name": "Yog‘och arrasi, firuza tutqich",
+  "stock": "in"
+ },
+ "37": {
+  "code": "UM-HS-005",
+  "price": 165000,
+  "name": "Ikki dastali arra",
+  "stock": "in"
+ },
+ "38": {
+  "code": "UM-HS-006",
+  "price": 45000,
+  "name": "Yog‘och arrasi, yog‘och-plastik tutqich",
+  "stock": "in"
+ },
+ "39": {
+  "code": "UM-HS-007",
+  "price": 95000,
+  "name": "Yirik tishli arra, qurilish bloklari uchun",
+  "stock": "in"
+ },
+ "40": {
+  "code": "UM-HS-008",
+  "price": 62000,
+  "name": "Bog‘ arrasi, tor tig‘li",
+  "stock": "in"
+ },
+ "41": {
+  "code": "UM-HS-009",
+  "price": 38000,
+  "name": "Yog‘och arrasi, qizil tutqich",
+  "stock": "in"
+ },
+ "42": {
+  "code": "UM-HS-010",
+  "price": 35000,
+  "name": "Kichik bog‘ arrasi",
+  "stock": "in"
+ },
+ "43": {
+  "code": "UM-AG-001",
+  "price": 540000,
+  "name": "Bolgarka (burchakli silliqlash mashinasi), kulrang",
+  "stock": "in"
+ },
+ "44": {
+  "code": "UM-AG-002",
+  "price": 1350000,
+  "name": "Katta bolgarka, ko‘k-kulrang",
+  "stock": "in"
+ },
+ "45": {
+  "code": "UM-AG-003",
+  "price": 780000,
+  "name": "Bolgarka, firuza-qora",
+  "stock": "in"
+ },
+ "46": {
+  "code": "UM-AG-004",
+  "price": 990000,
+  "name": "Katta diskli bolgarka, ko‘k",
+  "stock": "out"
+ },
+ "47": {
+  "code": "UM-AG-005",
+  "price": 1150000,
+  "name": "Bolgarka, to‘q ko‘k-qizil",
+  "stock": "in"
+ },
+ "48": {
+  "code": "UM-AG-006",
+  "price": 1290000,
+  "name": "Katta bolgarka, ko‘k",
+  "stock": "in"
+ },
+ "49": {
+  "code": "UM-AG-007",
+  "price": 1050000,
+  "name": "Bolgarka, firuza, uzun tutqich",
+  "stock": "in"
+ },
+ "50": {
+  "code": "UM-AG-008",
+  "price": 620000,
+  "name": "Bolgarka, kulrang-qizil",
+  "stock": "in"
+ },
+ "51": {
+  "code": "UM-GS-001",
+  "price": 680000,
+  "name": "Ixcham burchakli silliqlash mashinasi, firuza",
+  "stock": "in"
+ },
+ "52": {
+  "code": "UM-GS-002",
+  "price": 720000,
+  "name": "Burchakli silliqlash mashinasi, ko‘k-qora",
+  "stock": "in"
+ },
+ "53": {
+  "code": "UM-GS-003",
+  "price": 320000,
+  "name": "Burchakli silliqlash mashinasi, sariq-kulrang",
+  "stock": "in"
+ },
+ "54": {
+  "code": "UM-MS-001",
+  "price": 1850000,
+  "name": "Universal usta to‘plami, qizil g‘ilof",
+  "stock": "in"
+ },
+ "55": {
+  "code": "UM-MS-002",
+  "price": 1450000,
+  "name": "Universal asboblar to‘plami, plastik chemodan",
+  "stock": "in"
+ },
+ "56": {
+  "code": "UM-WS-001",
+  "price": 780000,
+  "name": "Kalitlar va boshlar to‘plami, chemodanda",
+  "stock": "in"
+ },
+ "57": {
+  "code": "UM-WS-002",
+  "price": 820000,
+  "name": "Boshlar to‘plami, ko‘k chemodan",
+  "stock": "in"
+ },
+ "58": {
+  "code": "UM-WS-003",
+  "price": 240000,
+  "name": "Yulduzchasimon boshlar to‘plami",
+  "stock": "in"
+ },
+ "59": {
+  "code": "UM-WS-004",
+  "price": 1150000,
+  "name": "Mexanik asboblar to‘plami, 108 dona",
+  "stock": "in"
+ },
+ "60": {
+  "code": "UM-WS-005",
+  "price": 1320000,
+  "name": "Mexanik asboblar to‘plami, 121 dona",
+  "stock": "in"
+ },
+ "61": {
+  "code": "UM-WS-006",
+  "price": 1950000,
+  "name": "Kalitlar to‘plami, 187 dona, alyuminiy chemodan",
+  "stock": "in"
+ },
+ "62": {
+  "code": "UM-WS-007",
+  "price": 260000,
+  "name": "Treshotkali kalitlar to‘plami",
+  "stock": "in"
+ },
+ "63": {
+  "code": "UM-WS-008",
+  "price": 180000,
+  "name": "Kombinatsiyalangan kalitlar to‘plami",
+  "stock": "in"
+ },
+ "64": {
+  "code": "UM-CS-001",
+  "price": 1150000,
+  "name": "Akkumulyatorli drel to‘plami, qora g‘ilof",
+  "stock": "in"
+ },
+ "65": {
+  "code": "UM-CS-002",
+  "price": 1050000,
+  "name": "Akkumulyatorli drel to‘plami, qizil tugmali g‘ilof",
+  "stock": "in"
+ },
+ "66": {
+  "code": "UM-CS-003",
+  "price": 1250000,
+  "name": "Akkumulyatorli drel to‘plami, firuza g‘ilof",
+  "stock": "in"
+ },
+ "67": {
+  "code": "UM-CS-004",
+  "price": 1180000,
+  "name": "Drel to‘plami, firuza g‘ilof, ko‘p uchlikli",
+  "stock": "in"
+ },
+ "68": {
+  "code": "UM-CS-005",
+  "price": 1390000,
+  "name": "Drel to‘plami, qora g‘ilof, qo‘shimcha moslamalar",
+  "stock": "low"
+ },
+ "69": {
+  "code": "UM-OT-001",
+  "price": 210000,
+  "name": "Bolalar uchun o‘yinchoq asboblar to‘plami",
+  "stock": "in"
+ },
+ "70": {
+  "code": "UM-OT-002",
+  "price": 150000,
+  "name": "Qo‘shimcha adapterlar va burag‘ichlar to‘plami",
+  "stock": "in"
+ }
+}
